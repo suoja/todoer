@@ -34,6 +34,8 @@
 Modifies the file without opening it to the user."
   (interactive "nInsert at position: ")
 
+  ;; See https://github.com/doomemacs/doomemacs/issues/7347#issuecomment-3154199084
+  (load-library "org-element.el")
   (let ((title (read-string "TODO Title: "))
 	(text (read-string "TODO Body: "))
 	(file (car org-agenda-files)))
